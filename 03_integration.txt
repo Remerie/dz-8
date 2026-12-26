@@ -1,0 +1,14 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /workspace/scratch/2acc714f25fb/bank_system/.venv/bin/python
+cachedir: .pytest_cache
+hypothesis profile 'default'
+rootdir: /workspace/scratch/2acc714f25fb/dz8_report_work/bank_system
+configfile: pytest.ini
+testpaths: tests
+plugins: cov-7.1.0, hypothesis-6.179.0
+collecting ... collected 83 items / 81 deselected / 2 selected
+
+tests/integration/test_bank_workflow.py::test_customer_full_workflow PASSED [ 50%]
+tests/integration/test_bank_workflow.py::test_cross_currency_between_customers PASSED [100%]
+
+======================= 2 passed, 81 deselected in 0.28s =======================

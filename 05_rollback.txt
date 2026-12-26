@@ -1,0 +1,15 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /workspace/scratch/2acc714f25fb/bank_system/.venv/bin/python
+cachedir: .pytest_cache
+hypothesis profile 'default'
+rootdir: /workspace/scratch/2acc714f25fb/dz8_report_work/bank_system
+configfile: pytest.ini
+plugins: cov-7.1.0, hypothesis-6.179.0
+collecting ... collected 14 items / 10 deselected / 4 selected
+
+tests/unit/test_transfer_service.py::test_currency_failure PASSED        [ 25%]
+tests/unit/test_transfer_service.py::test_atomic_rollback[False] PASSED  [ 50%]
+tests/unit/test_transfer_service.py::test_atomic_rollback[True] PASSED   [ 75%]
+tests/unit/test_transfer_service.py::test_savings_rollback_preserves_withdrawal_quota PASSED [100%]
+
+======================= 4 passed, 10 deselected in 0.19s =======================

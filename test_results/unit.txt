@@ -1,0 +1,21 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0
+rootdir: bank_system
+configfile: pytest.ini
+testpaths: tests
+plugins: cov-7.1.0, hypothesis-6.179.0
+collected 83 items / 2 deselected / 81 selected
+
+tests/unit/test_account.py ..........................                    [ 32%]
+tests/unit/test_account_service.py .......                               [ 40%]
+tests/unit/test_currency_api.py .........                                [ 51%]
+tests/unit/test_customer.py ........                                     [ 61%]
+tests/unit/test_exceptions.py .......                                    [ 70%]
+tests/unit/test_interest_service.py ..                                   [ 72%]
+tests/unit/test_memory_repo.py ...                                       [ 76%]
+tests/unit/test_properties.py ..                                         [ 79%]
+tests/unit/test_report_service.py ..                                     [ 81%]
+tests/unit/test_transaction.py .                                         [ 82%]
+tests/unit/test_transfer_service.py ..............                       [100%]
+
+======================= 81 passed, 2 deselected in 0.96s =======================
