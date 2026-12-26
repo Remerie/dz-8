@@ -40,7 +40,8 @@ python demo.py
 
 Создан клиент с тремя счетами. Выполнены пополнения, два перевода, начисление процентов на накопительный счёт и формирование выписки.
 
-![Результат запуска программы](screenshots/01_demo.png)
+<img width="850" height="620" alt="image" src="https://github.com/user-attachments/assets/f7fd4ae3-d2bb-4cd2-8248-2d4b23712e97" />
+
 
 | Счёт | После пополнения, RUB | После переводов, RUB | После начисления процентов, RUB |
 |---|---:|---:|---:|
@@ -63,7 +64,8 @@ python -m pytest -m "not integration"
 
 Успешно пройден 81 тест, включая параметризованные случаи и два теста на основе свойств. Два интеграционных теста исключены из запуска маркером.
 
-![Результаты модульного тестирования](screenshots/02_unit.png)
+<img width="858" height="620" alt="image" src="https://github.com/user-attachments/assets/43c4e6f2-b3a2-40fb-a46a-c7c1c62eda05" />
+
 
 ### 4.2. Интеграционные тесты
 
@@ -76,7 +78,8 @@ python -m pytest -m integration -v
 - полный сценарий работы клиента с тремя счетами, переводами, процентами и выпиской;
 - перевод между счетами разных клиентов с конвертацией валют.
 
-![Результаты интеграционного тестирования](screenshots/03_integration.png)
+<img width="1302" height="458" alt="image" src="https://github.com/user-attachments/assets/f1152652-f229-4197-a909-daf5b5871c7c" />
+
 
 ### 4.3. Покрытие кода
 
@@ -84,7 +87,8 @@ python -m pytest -m integration -v
 python -m pytest -q --cov=bank --cov-report=term-missing --cov-report=html --cov-fail-under=90
 ```
 
-![Результаты pytest-cov](screenshots/04_coverage.png)
+<img width="999" height="759" alt="image" src="https://github.com/user-attachments/assets/7f19e5bd-3748-4117-9acf-e31cd244c325" />
+
 
 | Показатель | Результат |
 |---|---:|
@@ -100,7 +104,8 @@ python -m pytest -q --cov=bank --cov-report=term-missing --cov-report=html --cov
 
 HTML-отчёт сформирован в каталоге `htmlcov`.
 
-![HTML-отчёт о покрытии](screenshots/05_html_coverage.png)
+<img width="1280" height="920" alt="image" src="https://github.com/user-attachments/assets/94d6da86-83ed-4385-9de8-b6fd2f8fb5c9" />
+
 
 Сводная таблица pytest-cov и HTML-отчёт отображают покрытие целым процентом (99%); точное значение 99,60% приведено в строке Required test coverage. Полный текстовый вывод проверок сохранён в папке `logs`.
 
@@ -112,7 +117,8 @@ python -m pytest tests/unit/test_transfer_service.py -v -k "currency_failure or 
 
 Проверены четыре сценария: ошибка валютного сервиса, ошибка зачисления до и после изменения баланса получателя, а также сохранение лимита снятий накопительного счёта после неуспешного перевода. Во всех случаях подтверждено восстановление состояния счетов и отсутствие расходования дневного лимита при сбое.
 
-![Проверка отката переводов](screenshots/06_rollback.png)
+<img width="1302" height="481" alt="image" src="https://github.com/user-attachments/assets/94671bc5-a296-429e-8d17-9fb3326f700a" />
+
 
 Все четыре тестовых случая пройдены успешно. Они входят в общее количество модульных тестов.
 
@@ -129,7 +135,8 @@ python -m pytest tests/unit/test_properties.py -v
 - баланс дебетового счёта соответствует сумме корректных операций пополнения и снятия;
 - при переводе между счетами одной валюты их суммарный баланс не изменяется.
 
-![Результаты Hypothesis](screenshots/07_hypothesis.png)
+<img width="1302" height="434" alt="image" src="https://github.com/user-attachments/assets/758d2436-0558-4165-a490-3a72a8137323" />
+
 
 Оба теста пройдены успешно. Они учтены в общем количестве 83 тестов; повторный запуск не увеличивает это количество.
 
